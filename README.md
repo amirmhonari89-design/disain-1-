@@ -42,6 +42,8 @@ template/
 │   └── img/thumbs/       hub thumbnails used by index.html
 ```
 
+The complete Orbital variant is isolated under `orbital/` with its own `README.md` and `CREDITS.md`; keep its assets separate from Aurora.
+
 The wheel also lists **Operations** (`operations.html`): queue, throughput chart, workers and error list, with the selected queue step shown in the inspector. Its mock data lives in `DATA.ops` in `assets/js/data.js`.
 
 Scripts are classic (non-module), so the pages also work from `file://`. Load them in this order:
